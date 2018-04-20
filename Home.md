@@ -10,14 +10,14 @@ https://msdn.microsoft.com/en-us/library/office/dn722376(v=exchg.150).aspx
 `=========`  
 `CalBackup`  
 `=========`  
-`Backs up Calendar Items to the CalBackup subfolder under the Calendar folder.`  
+`Backs up Calendar Items to the CalBackup subfolder under the Recoverable Items folder.`  
 
 `Usage:`  
-`CalBackup [-M <SMTP Address>] [-H] [-R] [-?]`  
+`CalBackup [-M <SMTP Address>] [-R] [-?]`  
 
-`-M   [Mailbox - will connect to the mailbox and perform the backup.]`  
-`-H   [Create and use a Hidden CalBackup subfolder under the Calendar folder.]`   
-`-R   [Restores items from the CalBackup folder back to the Calendar folder.]`  
+`-M   [Mailbox - will connect to the mailbox and perform the backup.]`     
+`-R   [Restores items from the CalBackup folder to the CalRestore folder.]`  
 `-?   [Shows this usage information.]`  
 
 `With the -M switch you will want to use the smtp address of the mailbox you wish to do the backup for.`  
+`If you use no switches you can use this tool to backup your Calendar.`
